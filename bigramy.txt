@@ -1,0 +1,10 @@
+n-gram licznosc
+AT 1
+ES 1
+HI 1
+IS 2
+SA 1
+SI 1
+ST 1
+TE 1
+TH 1

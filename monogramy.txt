@@ -1,0 +1,7 @@
+n-gram licznosc
+A 1
+E 1
+H 1
+I 2
+S 3
+T 3

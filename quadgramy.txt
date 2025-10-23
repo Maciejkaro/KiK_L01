@@ -1,0 +1,9 @@
+n-gram licznosc
+ATES 1
+HISI 1
+ISAT 1
+ISIS 1
+SATE 1
+SISA 1
+TEST 1
+THIS 1
